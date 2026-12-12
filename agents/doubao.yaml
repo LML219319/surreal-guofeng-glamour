@@ -1,0 +1,7 @@
+interface:
+  display_name: "超现实古风媚骨"
+  short_description: "素材参考生成暗调电影感古风写真"
+  default_prompt: "使用 $surreal-guofeng-glamour 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
